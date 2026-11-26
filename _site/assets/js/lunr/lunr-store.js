@@ -81,5 +81,17 @@ var store = [{
         "excerpt":"2026년 5월 9일-14일 남아프리카공화국 케이프타운에서 진행된 자기공명영상관련 최대국제학회 ISMRM2026에서 강정화 학생이 구연발표를 진행하여 Summa Cum Laude를 수상하였습니다. ISMRM Summa Cum Laude는 상위 5%이내의 우수 연구초록에 수여되는 상입니다. 강정화학생(박사과정)과 박다연학생(석사과정)이 남아프리카공화국 케이프타운에서 열린 ISMRM2026에 참석하였습니다. 강정화학생은 영유아의 뇌영상으로부터 나이정보와 같은 메타정보를 효과적으로 활용하여 맥락총을 자동분할하는 딥러닝모델을 제안한 연구에 대헤 구연으로 발표해...","categories": ["blog"],
         "tags": ["jekyll"],
         "url": "/blog/ISMRM2026/",
-        "teaser": "/assets/images/2026/ISMRM2026_01.jpeg"
+        "teaser": "/assets/images/award/ISMRM2026_summa_kjh.png"
+      },{
+        "title": "강정화, 송준영, 신재범학생 ICMRI2026 우수구연발표상 수상",
+        "excerpt":"2026년 8월 27일-28일 그랜드워커힐에서 진행된 자기공명영상관련 국제학회 ICMRI2026에서 강정화, 송준영, 신재범 학생이 수행한 연구에 대한 구연발표로 우수구연발표상 (Best Trainee Scientific Awards - Silver)을 수상하였습니다.                     ","categories": ["blog"],
+        "tags": ["jekyll"],
+        "url": "/blog/ICMRI2026/",
+        "teaser": "/assets/images/award/ICMRI2026_KJH.png"
+      },{
+        "title": "김예은학생 APCMBE2026 최우수포스터발표상 수상",
+        "excerpt":"2026년 11월 4일-7일 대구 엑스코에서 진행된 의공학분야의 국제학회의 APCMBE2026에서 김예은 학생이 수행한 연구에 대한 포스터발표로 최우수 포스터 발표상 (Best Poster Presentation Awards)을 수상하였습니다.           ","categories": ["blog"],
+        "tags": ["jekyll"],
+        "url": "/blog/APCMBE2026/",
+        "teaser": "/assets/images/award/APCMBE2026_KEY.jpeg"
       }]
